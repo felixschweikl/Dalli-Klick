@@ -30,7 +30,7 @@ def main():
     
     app.config["CUSTOM_STATIC_PATH"] = sys.argv[1]
     
-    for filename in os.listdir(sys.argv[1]):
+    for filename in sorted(os.listdir(sys.argv[1])): # os.listdir(sys.argv[1]):
         files.append(filename)
     
     app.run()
